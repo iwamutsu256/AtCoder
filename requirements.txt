@@ -1,0 +1,27 @@
+ac-library-python @ git+https://github.com/not522/ac-library-python@27fdbb71cd0d566bdeb12746db59c9d908c6b5d5
+appdirs==1.4.4
+attrs==25.1.0
+beautifulsoup4==4.13.3
+certifi==2025.1.31
+charset-normalizer==3.4.1
+colorama==0.4.6
+colorlog==6.9.0
+idna==3.10
+joblib==1.4.2
+jsonschema==4.23.0
+jsonschema-specifications==2024.10.1
+lxml
+numpy==2.2.3
+online-judge-api-client==10.10.1
+online-judge-tools==11.5.1
+referencing==0.36.2
+requests==2.32.3
+rpds-py
+scikit-learn==1.6.1
+scipy==1.15.2
+setuptools==75.8.2
+soupsieve==2.6
+threadpoolctl==3.6.0
+toml==0.10.2
+typing_extensions==4.12.2
+urllib3==2.3.0
